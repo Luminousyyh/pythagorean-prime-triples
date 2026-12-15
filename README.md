@@ -4,7 +4,7 @@
 
 **Yuhao Yao** · 15 December 2026 · 23 pages · MSC 11P32, 11N36, 11M26, 11B30
 
-**[Read the paper](paper.pdf)**　·　[Check the constants](verify.py)　·　[Join the mathematical discussion](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10144)
+**[Read the paper](paper.pdf)**　·　[Check the constants](verify.py)　·　[Read the discussion note in Chinese](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10144#discussioncomment-20415917)
 
 > [!IMPORTANT]
 > **Author review draft.** The exponent $25/128$ is a proposed bound awaiting independent mathematical review. The argument allows exceptional even integers. The question for every sufficiently large even integer remains open.
