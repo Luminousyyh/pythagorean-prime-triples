@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="264" viewBox="0 0 1120 264" role="img" aria-labelledby="title description">
+<title id="title">One shift, two prime counts</title>
+<desc id="description">The sides of a three-four-five triangle produce the coefficients eighteen, thirty-two and fifty after squaring and doubling. The two prime counts share k but may use different witnesses.</desc>
+<rect width="1120" height="264" rx="18" fill="#102538"/>
+<g fill="none" stroke="#294052" stroke-width="1"><path d="M70 44V215H298M70 158H222M70 101H146M146 215V101M222 215V158"/><path d="M368 40V224"/></g>
+<path d="M70 44V215H298Z" fill="#15384b" stroke="#f1be78" stroke-width="3" stroke-linejoin="round"/>
+<path d="M70 44V215H298" stroke="#6adbd0" stroke-width="4" fill="none"/>
+<path d="M70 194H91V215" stroke="#bdece7" fill="none" stroke-width="2"/>
+<g font-family="Georgia,serif" font-size="26" text-anchor="middle" fill="#bdece7"><text x="45" y="138">3</text><text x="182" y="244">4</text><text x="203" y="111" fill="#f1be78">5</text></g>
+<g font-family="Arial,sans-serif"><text x="412" y="62" font-size="17" letter-spacing="3" font-weight="bold" fill="#6adbd0">ANALYTIC NUMBER THEORY</text>
+<text x="410" y="119" font-size="44" font-family="Georgia,serif" fill="#f9f6ee">One shift, two prime counts</text>
+<text x="412" y="166" font-size="30" font-family="Georgia,serif" fill="#f1be78">18k² + 32k² = 50k²</text>
+<text x="412" y="212" font-size="21" fill="#c4d9e6">Both counts share k. Their witnesses may differ.</text></g></svg>
